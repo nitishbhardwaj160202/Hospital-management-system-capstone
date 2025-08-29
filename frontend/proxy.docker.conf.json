@@ -1,0 +1,29 @@
+{
+  "/api/patient": {
+    "target": "http://patient-service:5001",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": { "^/api/patient": "" }
+  },
+  "/api/doctor": {
+    "target": "http://doctor-service:5003",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": { "^/api/doctor": "" }
+  },
+  "/api/appointment": {
+    "target": "http://appointment-service:5002",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": { "^/api/appointment": "" }
+  },
+  "/auth": {
+    "target": "http://patient-service:5001",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "doctors": {
+    "5": {
+      "doctor_id": 5,
+      "name": "nitish ",
+      "specialization": "Dermatologist",
+      "available_times": [
+        "2025-08-25 22:30"
+      ]
+    },
+    "6": {
+      "doctor_id": 6,
+      "name": "Abhi",
+      "specialization": "Neurologist",
+      "available_times": [
+        "2025-08-26 12:30"
+      ]
+    },
+    "7": {
+      "doctor_id": 7,
+      "name": "Rahul",
+      "specialization": "Orthopedic",
+      "available_times": []
+    },
+    "8": {
+      "doctor_id": 8,
+      "name": "Ravi ",
+      "specialization": "cardiologist",
+      "available_times": []
+    },
+    "9": {
+      "doctor_id": 9,
+      "name": "yash",
+      "specialization": "ortho",
+      "available_times": []
+    }
+  },
+  "counter": 10
+}

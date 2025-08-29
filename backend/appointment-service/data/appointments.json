@@ -1,0 +1,35 @@
+{
+  "appointments": {
+    "1": {
+      "appointment_id": 1,
+      "patient_id": 6,
+      "patient_name": "Abhishek",
+      "doctor_id": 7,
+      "doctor_name": "Rahul",
+      "department": "orthopedic",
+      "time_slot": "2025-08-26 15:30",
+      "status": "Confirmed"
+    },
+    "2": {
+      "appointment_id": 2,
+      "patient_id": 6,
+      "patient_name": "Abhishek",
+      "doctor_id": 8,
+      "doctor_name": "Ravi ",
+      "department": "cardiologist",
+      "time_slot": "2025-08-28 10:30",
+      "status": "Confirmed"
+    },
+    "3": {
+      "appointment_id": 3,
+      "patient_id": 9,
+      "patient_name": "himesh",
+      "doctor_id": 9,
+      "doctor_name": "yash",
+      "department": "ortho",
+      "time_slot": "2025-08-28 15:30",
+      "status": "Confirmed"
+    }
+  },
+  "counter": 4
+}
